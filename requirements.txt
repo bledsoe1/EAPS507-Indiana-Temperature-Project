@@ -1,0 +1,12 @@
+numpy
+pandas
+xarray
+h5netcdf
+netCDF4
+geopandas
+shapely
+matplotlib
+scipy
+statsmodels
+pytest
+jupyter
