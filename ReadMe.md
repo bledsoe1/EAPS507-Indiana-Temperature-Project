@@ -13,9 +13,11 @@ How have average temperatures in Indiana changed from 1990 to 2025? I also wante
 - **Location:** Indiana
 - **Time period:** January 1990–December 2025
 
-I used monthly temperature data from NOAA's nClimGrid dataset. The NetCDF file is not included in this repository, so it needs to be downloaded separately and placed in the project folder before running the notebook.
+I used monthly temperature data from NOAA's nClimGrid dataset. The NetCDF file is not included in this repository, so it needs to be downloaded separately and placed in the project folder.
 
-The notebook accepts either `nclimgrid-tavg.nc` or `nclimgrid-tavg (1).nc`.
+The notebook accepts either of these filenames:
+- `nclimgrid-tavg.nc`
+- `nclimgrid-tavg (1).nc`
 
 ## Methods
 
@@ -37,7 +39,7 @@ The estimated statewide temperature trend was about **+0.245°C per decade** bet
 
 The ordinary regression p-value was 0.04937. After adjusting for autocorrelation with HAC standard errors, the p-value increased to 0.05478. This means the estimated trend is positive, but it does not meet the 5% statistical significance level after the adjustment.
 
-The monthly results also showed the expected seasonal pattern, with the lowest average temperatures in January and the highest in July.
+The monthly results showed the expected seasonal pattern, with the lowest average temperatures in January and the highest in July.
 
 The spatial map showed that temperatures increased across most of Indiana, although the amount of warming varied by location.
 
@@ -45,25 +47,23 @@ The spatial map showed that temperatures increased across most of Indiana, altho
 
 The project includes three figures:
 
-1. Annual average temperature in Indiana from 1990 to 2025.
-2. Average monthly temperature in Indiana.
-3. Spatial temperature trends across Indiana.
-
-These figures help show the overall temperature trend, seasonal differences, and how warming varies across the state.
+1. `figure1_annual_temperature.png` — Annual average temperature in Indiana from 1990 to 2025.
+2. `figure2_monthly_temperature.png` — Average temperature for each month.
+3. `figure3_spatial_trends.png` — Temperature trends across Indiana.
 
 ## Project Files
 
 ```text
 EAPS507-Indiana-Temperature-Project/
 EAPS507_Indiana_Temperature_Project.ipynb
- analysis_tools.py
-ReadMe.md
+analysis_tools.py
+README.md
 requirements.txt
-figure/
-figure1_notebook_preview.png
-figure2_notebook_preview.png
-figure3_notebook_preview.png
-test/
+figures/
+figure1_annual_temperature.png
+figure2_monthly_temperature.png
+figure3_spatial_trends.png
+tests/
 test_analysis_tools.py
 ```
 
@@ -74,4 +74,3 @@ This project only looks at Indiana's temperatures from 1990 through 2025. The an
 The statistical results are also affected by autocorrelation. After using HAC standard errors, the trend was no longer statistically significant at the 5% level. Another limitation is that the spatial results depend on the resolution of the dataset and the state boundary used to select the grid cells.
 
 A useful next step would be to compare Indiana's temperature trends with nearby states to see whether they have experienced similar changes.
-
