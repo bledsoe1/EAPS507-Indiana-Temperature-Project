@@ -15,7 +15,7 @@ How have average temperatures in Indiana changed from 1990 to 2025? I also wante
 
 I used monthly temperature data from NOAA's nClimGrid dataset. The NetCDF file is not included in this repository, so it needs to be downloaded separately and placed in the project folder.
 
-The notebook accepts either of these filenames:
+The notebook accepted either of the filenames:
 - `nclimgrid-tavg.nc`
 - `nclimgrid-tavg (1).nc`
 
@@ -29,9 +29,9 @@ I used linear regression to look at the overall temperature trend and created a 
 
 The calculations are organized into three functions in `analysis_tools.py`:
 
-1. `calculate_monthly_mean()` calculates the statewide monthly average temperature.
-2. `calculate_annual_mean()` calculates the annual average using the number of days in each month.
-3. `calculate_spatial_trend()` calculates the temperature trend for each grid cell in degrees Celsius per decade.
+1. `calculate_monthly_mean()` calculates the statewide monthly average temperature. (fig.1)
+2. `calculate_annual_mean()` calculates the annual average using the number of days in each month. (fig.2)
+3. `calculate_spatial_trend()` calculates the temperature trend for each grid cell in degrees Celsius per decade. (fig.3)
 
 ## Main Results
 
