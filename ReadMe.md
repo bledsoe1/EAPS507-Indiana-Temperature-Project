@@ -25,9 +25,9 @@ I used linear regression to look at the overall temperature trend and created a 
 
 The calculations are organized into three functions in `analysis_tools.py`:
 
-1. `calculate_monthly_mean` calculates the statewide monthly average temperature. (fig.1)
-2. `calculate_annual_mean` calculates the annual average using the number of days in each month. (fig.2)
-3. `calculate_spatial_trend` calculates the temperature trend for each grid cell in degrees Celsius per decade. (fig.3)
+1. `calculate_monthly_mean` calculates the statewide monthly average temperature.
+2. `calculate_annual_mean` calculates the annual average using the number of days in each month. 
+3. `calculate_spatial_trend` calculates the temperature trend for each grid cell in degrees Celsius per decade. 
 
 ## Main Results
 
